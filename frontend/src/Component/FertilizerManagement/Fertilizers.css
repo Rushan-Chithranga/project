@@ -1,0 +1,27 @@
+
+/* Page background */
+/* Page title */
+h1 {
+  text-align: center;
+  color: #2E7D32; /* 60% heading */
+  font-size: 28px;
+  margin-top: 30px;
+}
+
+/* Container for tasks */
+.task-container {
+  max-width: 1000px;
+  margin: 30px auto;
+  padding: 0 20px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+/* Fallback message */
+p {
+  text-align: center;
+  font-size: 18px;
+  color: #555;
+}

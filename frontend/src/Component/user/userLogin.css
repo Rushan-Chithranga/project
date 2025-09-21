@@ -1,0 +1,82 @@
+/* === Color Scheme ===
+   60%: Soft Green (Main)
+   30%: White (Background)
+   10%: Dark Green + Accent Yellow (Buttons / Highlights)
+*/
+
+.auth-container {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f3fdf4; /* soft green tint */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.login-container {
+  background-color: #ffffff; /* 30% white */
+  padding: 40px;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 100, 0, 0.1); /* subtle green shadow */
+  width: 350px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  border: 2px solid #b2dfdb; /* pale mint border */
+}
+
+.login-form h2 {
+  color: #2e7d32; /* main green */
+  margin-bottom: 24px;
+}
+
+.login-form input {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  border: 1px solid #c8e6c9; /* light green border */
+  border-radius: 8px;
+  outline: none;
+  font-size: 16px;
+  background-color: #f9fff9;
+}
+
+.login-form input:focus {
+  border-color: #66bb6a; /* highlight green */
+  box-shadow: 0 0 5px #a5d6a7;
+}
+
+.login-form button {
+  background-color: #388e3c; /* 10% accent green */
+  color: #ffffff;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  font-size: 16px;
+  margin-top: 10px;
+  transition: background-color 0.3s ease;
+}
+
+.login-form button:hover {
+  background-color: #2e7d32;
+}
+
+.login-form p {
+  margin-top: 16px;
+  font-size: 14px;
+  color: #555;
+}
+
+.login-form a {
+  color: #007e33; /* green accent link */
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.login-form a:hover {
+  text-decoration: underline;
+}

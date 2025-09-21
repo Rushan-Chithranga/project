@@ -1,0 +1,103 @@
+/* Full background */
+.updatecrop-page {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 40px;
+  background: url("../../assets/images/background_image.png") no-repeat center center;
+  background-size: cover;
+}
+
+/* Glassmorphism card */
+.updatecrop-card {
+  width: 100%;
+  max-width: 550px;
+  margin-top: 60px;
+  padding: 2.5rem;
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.15);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25);
+}
+
+/* Title */
+.form-title {
+  text-align: center;
+  font-size: 26px;
+  font-weight: 700;
+  margin-bottom: 1.5rem;
+  color: #2e7d32;
+}
+
+/* Form fields */
+.form-fields {
+  display: grid;
+  gap: 1rem;
+}
+
+label {
+  font-weight: 600;
+  color: #1b5e20;
+  font-size: 14px;
+  margin-bottom: 4px;
+  display: block;
+}
+
+input[type="text"],
+input[type="date"],
+select {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #a5d6a7;
+  border-radius: 10px;
+  font-size: 15px;
+  background: rgba(255, 255, 255, 0.85);
+}
+
+input:focus,
+select:focus {
+  border-color: #2e7d32;
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(46, 125, 50, 0.2);
+}
+
+/* Date grid */
+.date-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+
+/* Submit button */
+button {
+  padding: 14px;
+  background: #2e7d32;
+  color: #fff;
+  border: none;
+  border-radius: 10px;
+  font-weight: 600;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+button:hover {
+  background: #1b5e20;
+}
+
+.loading {
+  text-align: center;
+  font-size: 16px;
+  color: #444;
+  padding-top: 50px;
+}
+
+.error {
+  color: red;
+  font-size: 13px;
+  margin-top: 2px;
+}
+

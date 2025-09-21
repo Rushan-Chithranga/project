@@ -1,0 +1,123 @@
+/* Crop card container */
+.crop-card {
+  background-color: #f0fff4; /* Secondary (light mint) - 30% */
+  border: 1px solid #c6f6d5;
+  border-radius: 12px;
+  padding: 1.5rem;
+  margin: 1rem 0;
+  box-shadow: 0 6px 12px rgba(56, 161, 105, 0.2); /* Green shadow */
+  transition: transform 0.2s ease, box-shadow 0.3s ease;
+}
+
+.crop-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 24px rgba(56, 161, 105, 0.3);
+}
+
+/* Heading */
+.crop-card h2 {
+  color: #38a169; /* Primary green - 60% */
+  margin-bottom: 1rem;
+  font-size: 1.6rem;
+  border-bottom: 2px solid #c6f6d5;
+  padding-bottom: 0.5rem;
+}
+
+/* Paragraph text */
+.crop-card p {
+  font-size: 1rem;
+  line-height: 1.6;
+  margin: 0.3rem 0;
+  color: #2f4f4f; /* Dark slate as neutral text color */
+}
+
+.crop-card strong {
+  color: #4a3f35; /* Accent brown - 10% */
+}
+
+/* Auto-fetched Info blocks */
+.crop-card p:nth-child(n+8) {
+  background-color: #f9fafb; /* Light gray background */
+  border-left: 4px solid #38a169;
+  padding: 0.5rem 1rem;
+  border-radius: 6px;
+  margin-top: 0.8rem;
+}
+
+/* Link (Update button) */
+.crop-card a {
+  text-decoration: none;
+  background-color: #4a3f35; /* Accent brown */
+  color: #fff;
+  padding: 0.5rem 1rem;
+  border-radius: 8px;
+  margin-right: 1rem;
+  font-weight: 600;
+  transition: background-color 0.3s ease;
+}
+
+.crop-card a:hover {
+  background-color: #3b2f26;
+}
+
+/* Delete button */
+.crop-card button {
+  background-color: #38a169; /* Primary green */
+  color: #fff;
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.crop-card button:hover {
+  background-color: #2f855a;
+}
+
+.update-button {
+  background-color: #a5d6a7;
+  color: #2e7d32;
+  padding: 0.5rem 1rem;
+  border-radius: 6px;
+  font-weight: bold;
+  text-decoration: none;
+  transition: background-color 0.3s ease;
+}
+
+.update-button:hover {
+  background-color: #2e7d32;
+  color: white;
+}
+
+.delete-button {
+  background-color: #2e7d32;
+  color: white;
+  padding: 0.5rem 1rem;
+  border-radius: 6px;
+  font-weight: bold;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.delete-button:hover {
+  background-color: #1b5e20;
+}
+
+
+/* Responsive */
+@media (max-width: 600px) {
+  .crop-card {
+    padding: 1rem;
+  }
+
+  .crop-card h2 {
+    font-size: 1.4rem;
+  }
+
+  .crop-card p {
+    font-size: 0.95rem;
+  }
+}

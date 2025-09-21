@@ -1,0 +1,113 @@
+/* VillaList.css */
+
+/* Container Grid */
+.grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 20px;
+  padding: 0;
+}
+
+@media (min-width: 768px) {
+  .grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Villa Card */
+.grid > div {
+  background-color: #f3f4f6; /* 30% secondary color */
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(55, 65, 81, 0.1); /* 10% accent gray */
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.grid > div:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px rgba(55, 65, 81, 0.15);
+  cursor: pointer;
+}
+
+/* Card Content */
+h3 {
+  font-size: 1.25rem;
+  color: #16a34a; /* 60% main green color */
+  margin-bottom: 8px;
+  font-weight: 600;
+}
+
+p {
+  font-size: 0.95rem;
+  color: #374151; /* dark accent gray */
+  margin-bottom: 6px;
+}
+
+p.font-semibold {
+  color: #065f46; /* darker green for price */
+  font-weight: 600;
+}
+
+/* Image */
+img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 0 0 12px 12px;
+  margin-top: 8px;
+  border: 1px solid #d1fae5; /* soft green border */
+}
+
+/* Buttons */
+.flex button {
+  flex: 1;
+  font-size: 0.95rem;
+  padding: 10px 12px;
+  border: none;
+  border-radius: 8px;
+  color: #ffffff;
+  transition: all 0.3s ease;
+}
+
+/* Edit Button (green) */
+button.bg-yellow-500 {
+  background-color: #16a34a; /* main green */
+}
+
+button.bg-yellow-500:hover {
+  background-color: #15803d;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(22, 163, 74, 0.4);
+}
+
+/* Delete Button (accent color) */
+button.bg-red-500 {
+  background-color: #065f46; /* dark green / accent */
+}
+
+button.bg-red-500:hover {
+  background-color: #054f3c;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(6, 95, 70, 0.4);
+}
+
+
+/* Responsive Adjustments */
+@media (max-width: 480px) {
+  img {
+    height: 160px;
+  }
+
+  h3 {
+    font-size: 1.1rem;
+  }
+
+  p {
+    font-size: 0.9rem;
+  }
+
+  .flex button {
+    padding: 8px 10px;
+    font-size: 0.9rem;
+  }
+}

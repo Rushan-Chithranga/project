@@ -1,0 +1,51 @@
+.sales-form {
+  max-width: 600px;
+  margin: 40px auto;
+  padding: 25px;
+  border: 2px solid #4caf50;
+  border-radius: 10px;
+  background: #f9fff9;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.sales-form h2, .sales-form h4 {
+  color: #2e7d32;
+}
+
+.sales-form input {
+  display: block;
+  margin: 10px 0;
+  padding: 8px;
+  width: 100%;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.fertilizer-row {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.fertilizer-row input {
+  flex: 1;
+}
+
+.sales-form button {
+  background-color: #4caf50;
+  color: white;
+  padding: 10px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.sales-form button:hover {
+  background-color: #388e3c;
+}
+
+.net-income {
+  margin-top: 15px;
+  font-size: 18px;
+  color: #1b5e20;
+}

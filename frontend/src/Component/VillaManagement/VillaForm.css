@@ -1,0 +1,98 @@
+/* VillaForm.css */
+
+/* Form container */
+form {
+  background-color: #ffffff; /* White background */
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1); /* Soft shadow */
+  border-radius: 12px;
+  padding: 24px;
+  max-width: 500px;
+  margin: 0 auto;
+  transition: all 0.3s ease;
+}
+
+/* Form heading */
+form h2 {
+  font-size: 1.5rem;
+  color: #333333;
+  margin-bottom: 16px;
+  text-align: center;
+}
+
+/* Inputs & textarea */
+input[type="text"],
+input[type="number"],
+textarea,
+input[type="file"] {
+  width: 100%;
+  padding: 12px 14px;
+  margin-bottom: 16px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 1rem;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+  outline: none;
+}
+
+/* Focus effect */
+input:focus,
+textarea:focus {
+  border-color: #3b82f6; /* Blue accent */
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.2);
+}
+
+/* File input styling */
+input[type="file"] {
+  padding: 6px 10px;
+  border: none;
+}
+
+/* Image preview */
+img {
+  display: block;
+  max-width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-bottom: 16px;
+  border: 1px solid #ddd;
+}
+
+/* Buttons */
+button {
+  font-size: 1rem;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+/* Primary button */
+button.bg-blue-500 {
+  background-color: #3b82f6;
+  color: #ffffff;
+}
+
+button.bg-blue-500:hover {
+  background-color: #2563eb;
+  box-shadow: 0 4px 10px rgba(59, 130, 246, 0.4);
+}
+
+/* Cancel button */
+button.bg-gray-500 {
+  background-color: #9ca3af;
+  color: #ffffff;
+}
+
+button.bg-gray-500:hover {
+  background-color: #6b7280;
+  box-shadow: 0 4px 10px rgba(156, 163, 175, 0.4);
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  form {
+    padding: 16px;
+  }
+}

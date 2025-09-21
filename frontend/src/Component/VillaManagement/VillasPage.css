@@ -1,0 +1,84 @@
+/* VillasPage.css */
+
+/* Overall container */
+.villas-page {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  padding: 1.5rem;
+  background-color: #f9fafb; /* soft light background */
+}
+
+/* Form container */
+.villa-form-container {
+  background-color: #ffffff;
+  padding: 1.5rem;
+  border-radius: 12px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+  max-width: 600px;
+  margin: 0 auto; /* center on page */
+}
+
+/* VillaList container */
+.villa-list-container {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+}
+
+@media (min-width: 768px) {
+  .villa-list-container {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Section titles */
+.villas-page h2 {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #111827;
+  margin-bottom: 1rem;
+}
+
+/* Optional: page padding adjustments */
+.villa-list-container,
+.villa-form-container {
+  width: 100%;
+}
+
+/* Add spacing for form inputs inside form container */
+.villa-form-container input,
+.villa-form-container textarea,
+.villa-form-container button {
+  width: 100%;
+  margin-bottom: 0.75rem;
+}
+
+/* Buttons style */
+.villa-form-container button {
+  cursor: pointer;
+  font-weight: 600;
+  border: none;
+  border-radius: 8px;
+  padding: 0.5rem 1rem;
+  transition: background-color 0.2s ease;
+}
+
+.villa-form-container button[type="submit"] {
+  background-color: #3b82f6;
+  color: white;
+}
+
+.villa-form-container button[type="submit"]:hover {
+  background-color: #2563eb;
+}
+
+.villa-form-container button[type="button"] {
+  background-color: #6b7280;
+  color: white;
+  margin-left: 0.5rem;
+}
+
+.villa-form-container button[type="button"]:hover {
+  background-color: #4b5563;
+}

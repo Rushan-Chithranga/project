@@ -1,0 +1,74 @@
+/* Base reset */
+* {
+  box-sizing: border-box;
+}
+
+.nav-bar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background-color: #2e7d32; /* Primary green */
+  padding: 18px 40px;
+  min-height: 70px; /* Ensures full bar height */
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  z-index: 1000;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* Nav links layout */
+.nav-list {
+  display: flex;
+  align-items: center;
+  list-style: none;
+  gap: 40px;
+  margin: 0;
+  padding: 0;
+  flex-wrap: wrap;
+}
+
+.nav-list li {
+  font-size: 1rem;
+}
+
+/* Links */
+.nav-list a {
+  color: #ffffff; /* Secondary white */
+  text-decoration: none;
+  padding: 6px 10px;
+  border-radius: 4px;
+  transition: background-color 0.3s ease;
+}
+
+.nav-list a:hover {
+  background-color: rgba(255, 255, 255, 0.2);
+}
+
+/* Logged-in user */
+.nav-user {
+  color: #fdd835; /* Accent yellow */
+  font-weight: 600;
+}
+
+/* Logout button */
+.logout-btn {
+  background-color: #1b5e20; /* Darker green */
+  color: #ffffff;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: background-color 0.3s ease;
+}
+
+.logout-btn:hover {
+  background-color: #33691e;
+}
+
+/* Avoid content being hidden under the fixed navbar */
+.page-content {
+  margin-top: 80px;
+}
